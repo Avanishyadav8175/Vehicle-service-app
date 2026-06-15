@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Vehicle Service",
+    "slug": "tractor-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F97316"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.avanish8175.tractorapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F97316"
+      },
+      "package": "com.avanish8175.tractorapp",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Gallery access chahiye work photos ke liye",
+          "cameraPermission": "Camera access chahiye work photos ke liye"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "80a7b315-58dd-41f9-aacb-610429047f64"
+      }
+    }
+  }
+}
